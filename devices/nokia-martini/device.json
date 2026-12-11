@@ -1,0 +1,27 @@
+{
+  "name": "Lumia 925",
+  "codename": "nokia-martini",
+  "arch": "armv7",
+  "pmos_device": "nokia-martini",
+  "status": "port",
+  "maintainer": "thangnv1205",
+  "works": [],
+  "missing": [
+    "display",
+    "touch",
+    "gpu",
+    "wifi",
+    "bluetooth",
+    "audio",
+    "charging",
+    "battery",
+    "usb",
+    "rotation",
+    "vibration",
+    "modem",
+    "camera",
+    "suspend"
+  ],
+  "install": "emmc",
+  "notes": "MSM8960 (Snapdragon S4 Plus, 2x Krait 1.5 GHz), 1 GB RAM, Adreno 225, MDP4, 768x1280 AMOLED. Not tried on the phone yet: nothing is marked as working. No postmarketOS port exists: the device tree is to be written on mainline MSM8960, the Galaxy S4 port (samsung-jflte, APQ8064) is the closest reference. No microSD slot: Cheip OS goes to the internal memory and replaces Windows Phone, so a full backup through WPInternals mass storage mode comes first. Display: cheip-session picks plain KMS by itself on this SoC, FemtoVG on the GPU and the CPU (linuxkms-software) after two crashes; whether Adreno 225 (freedreno a2xx) carries the shell is still to be measured."
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+# 512 MB of RAM: the shell's default compressed swap is half of the memory
+# rounded up to a whole GB, at least 1 GB, twice what this phone has. Start
+# at 512 MB (a step of the slider in Settings > System > RAM swap). Only when
+# the user never chose a size: their choice is kept.
+mkdir -p /var/lib/cheip
+[ -e /var/lib/cheip/zram ] || echo 512 > /var/lib/cheip/zram
+exit 0

@@ -1,0 +1,28 @@
+{
+  "name": "Lumia 520",
+  "codename": "nokia-fame",
+  "arch": "armv7",
+  "pmos_device": "nokia-fame",
+  "status": "port",
+  "maintainer": "thangnv1205",
+  "works": [],
+  "missing": [
+    "display",
+    "touch",
+    "gpu",
+    "wifi",
+    "bluetooth",
+    "audio",
+    "charging",
+    "battery",
+    "usb",
+    "rotation",
+    "vibration",
+    "modem",
+    "camera",
+    "suspend",
+    "android-apps"
+  ],
+  "install": "lumia-sd",
+  "notes": "MSM8227 (Snapdragon S4 Plus, 2x Krait 1.0 GHz), 512 MB RAM, Adreno 305, MDP4, 480x800. Not tried on the phone yet: nothing is marked as working. Kernel: postmarketOS nokia-fame (linux-postmarketos-qcom-msm8227). Boots from microSD like the Lumia 735, Windows Phone stays on the phone; whether BootShim + lk2nd-msm8960 starts from the Windows Phone 8 boot menu is still to be checked. The Lumia MDP backends write MSM8226 MDSS registers and this SoC has MDP4: cheip-session picks plain KMS by itself here (FemtoVG on the GPU, the CPU after two crashes). Half the usual memory: compressed swap starts at 512 MB instead of 1 GB, the browser keeps one live tab (cheip-web does this below 1 GB). Android apps (Waydroid) are not recommended on 512 MB."
+}

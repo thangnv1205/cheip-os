@@ -1,0 +1,20 @@
+# Device fixes for Cheip OS on the Nokia Lumia 520 (nokia-fame)
+pkgname=cheip-device-nokia-fame
+pkgver=0.1
+pkgrel=0
+pkgdesc="Cheip OS: Lumia 520 (nokia-fame) device fixes"
+url="https://github.com/cheipstudio-cmyk/cheip-os"
+arch="noarch"
+license="GPL-3.0-or-later"
+depends="cheip-shell"
+install="$pkgname.post-install"
+options="!check"
+source=""
+
+# Nothing to install yet: the default swap size is set once by the
+# post-install. The display needs no setting: cheip-session picks plain KMS
+# (FemtoVG on the GPU, the CPU after two crashes) on any SoC that is not the
+# Lumia 735's, and this one has MDP4.
+package() {
+	mkdir -p "$pkgdir"
+}

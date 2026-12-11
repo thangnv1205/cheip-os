@@ -153,6 +153,49 @@
    "works": null,
    "missing": null,
    "folder": "lenovo-lxf-p5100"
+  },
+  {
+   "id": "lumia-520",
+   "name": "Lumia 520",
+   "maker": "Nokia",
+   "status": "progress",
+   "install": null,
+   "match": {
+    "usb": [
+     "Lumia 520",
+     "RM-914",
+     "RM-915",
+     "fame"
+    ],
+    "fastboot": [
+     "fame"
+    ]
+   },
+   "works": null,
+   "missing": null,
+   "folder": "nokia-fame"
+  },
+  {
+   "id": "lumia-925",
+   "name": "Lumia 925",
+   "maker": "Nokia",
+   "status": "progress",
+   "install": null,
+   "match": {
+    "usb": [
+     "Lumia 925",
+     "RM-892",
+     "RM-893",
+     "RM-910",
+     "martini"
+    ],
+    "fastboot": [
+     "martini"
+    ]
+   },
+   "works": null,
+   "missing": null,
+   "folder": "nokia-martini"
   }
  ]
 }
